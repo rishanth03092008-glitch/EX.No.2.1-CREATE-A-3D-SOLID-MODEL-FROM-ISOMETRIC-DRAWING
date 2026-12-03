@@ -25,7 +25,7 @@ Step 2:
 <img width="827" height="520" alt="Screenshot 2026-11-30 161809" src="https://github.com/user-attachments/assets/0651d35a-6dd8-4b46-89df-d594e075fa9a" />
 Step 3:
 
-      * Select the top portion.
+        * Select the top portion.
   
   * On the left corner draw a square of size 12 mm
   * On the right corner draw a circle of diameeter 20 mm
@@ -33,7 +33,7 @@ Step 3:
 <img width="877" height="445" alt="Screenshot 2026-11-30 161848" src="https://github.com/user-attachments/assets/2266a6a4-c650-41e1-b257-4dc1df970bfb" />
 Step 4:
      
-      * On the centre draw a rectangle.
+         * On the centre draw a rectangle.
   
   * Extrude it and draw a line on it at the angle 45 degree
   * slice the unwanted part
