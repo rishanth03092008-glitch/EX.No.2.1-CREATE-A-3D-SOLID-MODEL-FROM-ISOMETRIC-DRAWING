@@ -23,7 +23,7 @@ Step 2:
   * Draw a circle of diameter 50 mm
   * extrude it using extrude option and that will be the lens.
 <img width="827" height="520" alt="Screenshot 2026-11-30 161809" src="https://github.com/user-attachments/assets/0651d35a-6dd8-4b46-89df-d594e075fa9a" />
-Step 3:
+     Step 3:
 
 
     * Select the top portion.
@@ -32,7 +32,7 @@ Step 3:
   * On the right corner draw a circle of diameeter 20 mm
   * at last extrude both
 <img width="877" height="445" alt="Screenshot 2026-11-30 161848" src="https://github.com/user-attachments/assets/2266a6a4-c650-41e1-b257-4dc1df970bfb" />
-Step 4:
+       Step 4:
      
 
      * On the centre draw a rectangle.
