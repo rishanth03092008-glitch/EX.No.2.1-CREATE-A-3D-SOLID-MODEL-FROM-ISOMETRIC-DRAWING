@@ -1,5 +1,5 @@
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date:
+## Date: 30/11/2026
 
 ## AIM
 To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
@@ -11,66 +11,32 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE
-
- ### STEP-1:  Start the sketch command
-
-   Select Sketch > Create Sketch.
-
- ### STEP-2:  Select the Sketch Plane
-
-   Select the Front (XZ) Plane
-
-### STEP-3: Create a Rectangle 
-
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
-
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+Step 1:
+* Select the XY plane
+* draw a rectangle of length 100 mm
+* click finish sketch and extrude it for 15mm
+<img width="1020" height="621" alt="Screenshot 2026-11-30 161723" src="https://github.com/user-attachments/assets/df0ad1f4-fbd8-45c8-8bc4-92f834e2f8a5" />
+Step 2:
+* Select the front plane
+* Draw a circle of diameter 50 mm
+* extrude it using extrude option and that will be the lens.
+<img width="827" height="520" alt="Screenshot 2026-11-30 161809" src="https://github.com/user-attachments/assets/0651d35a-6dd8-4b46-89df-d594e075fa9a" />
+Step 3:
+* Select the top portion.
+* On the left corner draw a square of size 12 mm
+* On the right corner draw a circle of diameeter 20 mm
+* at last extrude both
+<img width="877" height="445" alt="Screenshot 2026-11-30 161848" src="https://github.com/user-attachments/assets/2266a6a4-c650-41e1-b257-4dc1df970bfb" />
+Step 4:
+* On the centre draw a rectangle.
+* Extrude it and draw a line on it at the angle 45 degree
+* slice the unwanted part
+* and thus the camera is designed.
+<img width="487" height="701" alt="Screenshot 2026-11-30 161928" src="https://github.com/user-attachments/assets/5e12eefd-5619-4bf5-929f-1d5c2469e6d9" />
 
 ## OUTPUT
+<img width="837" height="680" alt="Screenshot 2026-11-30 161946" src="https://github.com/user-attachments/assets/54e533f8-3de9-4271-9a96-cf2c4040d802" />
+<img width="943" height="668" alt="Screenshot 2026-12-03 215924" src="https://github.com/user-attachments/assets/be6506d2-38c2-4a8d-8c83-b81c09455298" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
